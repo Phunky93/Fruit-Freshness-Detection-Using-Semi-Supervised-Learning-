@@ -52,15 +52,19 @@ Split: 10% labeled / 80% unlabeled / 10% test
 
 
 
-\## How to Run
+## How to Run
+1. Open the notebook in Google Colab
+2. Upload your `kaggle.json` API key when prompted
+3. Run all cells in order
+4. Trained model saves to `/content/saved_model/`
 
-1\. Open the notebook in Google Colab
+> **Note:** GitHub may not render the notebooks directly due to file size.
+> Please use the links below to view them in Google Colab.
 
-2\. Upload your `kaggle.json` API key when prompted
-
-3\. Run all cells in order
-
-4\. Trained model saves to `/content/saved\_model/`
+## View Notebooks
+- [FreeMatch + ViT (Primary Model)](https://colab.research.google.com/drive/1oKC65yEbhPdE2z4Xnc0xk1I1raE3ZEc3?usp=sharing)
+- [FixMatch + ViT (Algorithm Comparison)](https://colab.research.google.com/drive/1lduBHb6rUFk2aIA5tvigaG7Ol-lQnV6l?usp=sharing)
+- [FreeMatch + ResNet50 (Architecture Comparison)](https://colab.research.google.com/drive/1tfuGzXsuZ-pvKV8lZMWJXZU6HSnZtT-7?usp=sharing)
 
 
 
